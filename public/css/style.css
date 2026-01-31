@@ -1,0 +1,198 @@
+/* ===== CSS Kustom dengan Transisi Menarik ===== */
+
+/* ===== Smooth Scroll ===== */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ===== Smooth Transition for Interactive Elements ===== */
+a,
+button {
+  transition: all 0.3s ease;
+}
+
+/* ===== Card Hover Effects ===== */
+main .rounded-lg.shadow-lg,
+main .rounded-lg.shadow-md,
+main .rounded-lg.shadow-xl {
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+main .rounded-lg.shadow-lg:hover,
+main .rounded-lg.shadow-md:hover,
+main .rounded-lg.shadow-xl:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Image Hover Zoom ===== */
+main .group img,
+main .overflow-hidden img {
+  transition: transform 0.5s ease;
+}
+
+main .group:hover img {
+  transform: scale(1.1);
+}
+
+/* ===== Button Glow Effect ===== */
+a.bg-blue-600,
+a.bg-white.text-blue-600,
+button.bg-blue-600,
+button[type="submit"] {
+  position: relative;
+  overflow: hidden;
+}
+
+a.bg-blue-600::before,
+button.bg-blue-600::before,
+button[type="submit"]::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.3),
+    transparent
+  );
+  transition: left 0.5s;
+}
+
+a.bg-blue-600:hover::before,
+button.bg-blue-600:hover::before,
+button[type="submit"]:hover::before {
+  left: 100%;
+}
+
+/* ===== Navigation Link Underline Effect ===== */
+header nav a {
+  position: relative;
+}
+
+header nav a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #3b82f6;
+  transition: width 0.3s ease;
+}
+
+header nav a:hover::after {
+  width: 100%;
+}
+
+/* ===== Form Input Focus Effects ===== */
+input:focus,
+textarea:focus,
+select:focus {
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+  transition: box-shadow 0.3s ease;
+}
+
+/* ===== Gallery Overlay Effect ===== */
+main .group .absolute {
+  transition: all 0.3s ease;
+}
+
+/* ===== Timeline Circle Pulse ===== */
+@keyframes circlePulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(59, 130, 246, 0);
+  }
+}
+
+main .rounded-full.bg-blue-500 {
+  animation: circlePulse 2s infinite;
+}
+
+/* ===== Social Icon Hover ===== */
+footer a svg {
+  transition: transform 0.3s ease;
+}
+
+footer a:hover svg {
+  transform: scale(1.2);
+}
+
+/* ===== Page Title Fade Animation ===== */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Page title animation */
+main > section:first-child h1 {
+  animation: fadeInDown 0.6s ease-out both;
+}
+
+main > section:first-child p {
+  animation: fadeInUp 0.6s ease-out 0.2s both;
+}
+
+/* Hero content stagger animation */
+section.bg-blue-600 h1 {
+  animation: fadeInUp 0.8s ease-out 0.1s both;
+}
+
+section.bg-blue-600 p {
+  animation: fadeInUp 0.8s ease-out 0.3s both;
+}
+
+section.bg-blue-600 a {
+  animation: fadeInUp 0.8s ease-out 0.5s both;
+}
+
+/* ===== Filter Button Active State ===== */
+main button.bg-blue-600 {
+  transition: all 0.3s ease;
+}
+
+main button.bg-white:hover {
+  background-color: #e5e7eb;
+}
+
+/* ===== Pagination Hover ===== */
+nav a.px-4:hover {
+  transform: scale(1.05);
+}
+
+/* ===== Disable animations for reduced motion ===== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
