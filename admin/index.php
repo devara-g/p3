@@ -114,7 +114,7 @@
                             <h2 class="text-lg md:text-xl font-bold text-slate-800">Berita Terbaru</h2>
                             <p class="text-[10px] md:text-xs text-slate-400 font-medium">Postingan baru dalam 7 hari terakhir</p>
                         </div>
-                        <a href="berita.php" class="text-blue-600 text-xs md:text-sm font-bold hover:underline bg-blue-50 px-4 py-2 rounded-xl">Lihat Semua</a>
+                        <a href="berita/" class="text-blue-600 text-xs md:text-sm font-bold hover:underline bg-blue-50 px-4 py-2 rounded-xl">Lihat Semua</a>
                     </div>
                     <div class="divide-y divide-slate-50">
                         <!-- News Item 1 -->
@@ -182,7 +182,7 @@
                                 </div>
                             </div>
                         </div>
-                        <a href="pesan.php" class="block w-full text-center mt-10 py-4 bg-white/10 rounded-2xl text-sm font-bold hover:bg-white/20 transition-all border border-white/10 uppercase tracking-widest">Lihat Semua Pesan</a>
+                        <a href="pesan/" class="block w-full text-center mt-10 py-4 bg-white/10 rounded-2xl text-sm font-bold hover:bg-white/20 transition-all border border-white/10 uppercase tracking-widest">Lihat Semua Pesan</a>
                     </div>
                     <!-- Decoration -->
                     <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-blue-600/20 rounded-full blur-[100px]"></div>
@@ -192,19 +192,19 @@
                 <div class="bg-white rounded-[2.5rem] p-8 shadow-sm border border-slate-100" data-aos="fade-left" data-aos-delay="200">
                     <h2 class="text-xl font-bold text-slate-800 mb-6">Akses Cepat</h2>
                     <div class="grid grid-cols-2 gap-4">
-                        <button class="p-4 bg-blue-50 text-blue-600 rounded-2xl text-xs font-bold hover:bg-blue-600 hover:text-white transition-all flex flex-col items-center gap-3 border border-blue-100">
+                        <a href="berita/create.php" class="p-4 bg-blue-50 text-blue-600 rounded-2xl text-xs font-bold hover:bg-blue-600 hover:text-white transition-all flex flex-col items-center gap-3 border border-blue-100">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
                             </svg>
                             Buat Berita
-                        </button>
-                        <button class="p-4 bg-purple-50 text-purple-600 rounded-2xl text-xs font-bold hover:bg-purple-600 hover:text-white transition-all flex flex-col items-center gap-3 border border-purple-100">
+                        </a>
+                        <a href="galeri/create.php" class="p-4 bg-purple-50 text-purple-600 rounded-2xl text-xs font-bold hover:bg-purple-600 hover:text-white transition-all flex flex-col items-center gap-3 border border-purple-100">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
                             </svg>
                             Upload Foto
-                        </button>
+                        </a>
                     </div>
                 </div>
             </div>
