@@ -28,7 +28,7 @@
             <div class="flex items-center justify-between">
                 <!-- Logo -->
                 <a href="index.php" class="text-2xl font-bold text-blue-600 hover:text-blue-800 transition-colors">
-                SMP PGRI 3 KOTA BOGOR   
+                    SMP PGRI 3 KOTA BOGOR
                 </a>
 
                 <!-- Navigasi Desktop -->
@@ -36,6 +36,7 @@
                     <a href="index.php" class="text-gray-600 hover:text-blue-600 transition-colors">Beranda</a>
                     <a href="public/tentang-kami.php" class="text-gray-600 hover:text-blue-600 transition-colors">Tentang Kami</a>
                     <a href="public/akademik.php" class="text-gray-600 hover:text-blue-600 transition-colors">Akademik</a>
+                    <a href="public/struktur.php" class="text-gray-600 hover:text-blue-600 transition-colors">Struktur</a>
                     <a href="public/pendaftaran.php" class="text-gray-600 hover:text-blue-600 transition-colors">Pendaftaran</a>
                     <a href="public/berita.php" class="text-gray-600 hover:text-blue-600 transition-colors">Berita</a>
                     <a href="public/galeri.php" class="text-gray-600 hover:text-blue-600 transition-colors">Galeri</a>
@@ -56,12 +57,13 @@
         <!-- Menu Mobile (hidden by default) -->
         <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200">
             <a href="index.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Beranda</a>
-            <a href="tentang-kami.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Tentang Kami</a>
-            <a href="akademik.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Akademik</a>
-            <a href="pendaftaran.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Pendaftaran</a>
-            <a href="berita.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Berita</a>
-            <a href="galeri.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Galeri</a>
-            <a href="kontak.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Kontak</a>
+            <a href="public/tentang-kami.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Tentang Kami</a>
+            <a href="public/akademik.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Akademik</a>
+            <a href="public/struktur.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Struktur</a>
+            <a href="public/pendaftaran.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Pendaftaran</a>
+            <a href="public/berita.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Berita</a>
+            <a href="public/galeri.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Galeri</a>
+            <a href="public/kontak.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Kontak</a>
         </div>
     </header>
 
@@ -70,84 +72,84 @@
     <!-- Konten utama halaman akan dimulai di sini -->
     <main>
 
-<!-- ===== Hero Section ===== -->
-<section class="relative bg-blue-600 text-white text-center py-20 px-6">
-    <div class="absolute inset-0 bg-black opacity-40"></div>
-    <div class="relative z-10">
-        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mb-4">Membangun Generasi Unggul dan Berkarakter</h1>
-        <p class="text-lg md:text-xl text-blue-200 max-w-3xl mx-auto mb-8">
-            Selamat datang di website resmi Nama Sekolah, tempat kami mencetak masa depan yang cerah melalui pendidikan berkualitas.
-        </p>
-        <a href="pendaftaran.php" class="bg-white text-blue-600 font-bold py-3 px-8 rounded-full hover:bg-blue-100 transition-transform transform hover:scale-105">
-            Daftar Sekarang
-        </a>
-    </div>
-</section>
-
-<!-- ===== Sambutan Kepala Sekolah ===== -->
-<section class="py-16 bg-white">
-    <div class="container mx-auto px-6">
-        <div class="flex flex-col md:flex-row items-center gap-12">
-            <div class="md:w-1/3 text-center">
-                <img src="https://via.placeholder.com/250" alt="Foto Kepala Sekolah" class="rounded-full shadow-lg mx-auto w-48 h-48 md:w-64 md:h-64 object-cover">
-                <h3 class="mt-4 text-xl font-bold">Bpk. indra robriandri M.Pd.</h3>
-                <p class="text-gray-500">Kepala Sekolah</p>
-            </div>
-            <div class="md:w-2/3">
-                <h2 class="text-3xl font-bold text-gray-800 mb-4">Sambutan Hangat</h2>
-                <p class="text-gray-600 leading-relaxed mb-4">
-                    Assalamu'alaikum Wr. Wb.
-                    <br>
-                    Puji syukur kehadirat Tuhan Yang Maha Esa, yang telah memberikan kita kesempatan untuk terus berkarya di dunia pendidikan. Saya sangat bangga menyambut Anda di rumah digital kami. Website ini merupakan cerminan dari semangat, dedikasi, dan inovasi yang kami tanamkan di Nama Sekolah.
+        <!-- ===== Hero Section ===== -->
+        <section class="relative bg-blue-600 text-white text-center py-20 px-6">
+            <div class="absolute inset-0 bg-black opacity-40"></div>
+            <div class="relative z-10">
+                <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mb-4">Membangun Generasi Unggul dan Berkarakter</h1>
+                <p class="text-lg md:text-xl text-blue-200 max-w-3xl mx-auto mb-8">
+                    Selamat datang di website SMP PGRI 3 Kota Bogor, tempat kami mencetak masa depan yang cerah melalui pendidikan berkualitas.
                 </p>
-                <p class="text-gray-600 leading-relaxed">
-                    Kami berkomitmen untuk menyediakan lingkungan belajar yang aman, mendukung, dan menantang bagi setiap siswa. Mari bersama-sama kita wujudkan visi pendidikan yang lebih baik.
-                </p>
+                <a href="pendaftaran.php" class="bg-white text-blue-600 font-bold py-3 px-8 rounded-full hover:bg-blue-100 transition-transform transform hover:scale-105">
+                    Daftar Sekarang
+                </a>
             </div>
-        </div>
-    </div>
-</section>
+        </section>
 
-<!-- ===== Fitur Unggulan/Berita ===== -->
-<section class="py-16">
-    <div class="container mx-auto px-6">
-        <h2 class="text-3xl font-bold text-center mb-10">Informasi Terkini</h2>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <!-- Kartu 1: Berita -->
-            <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
-                <img src="https://via.placeholder.com/400x250/1/DDD" alt="Ilustrasi Berita" class="w-full h-48 object-cover">
-                <div class="p-6">
-                    <span class="text-sm text-blue-500 bg-blue-100 py-1 px-3 rounded-full">Berita</span>
-                    <h3 class="text-xl font-bold my-3">Siswa Nama Sekolah Raih Juara 1 Lomba Sains Nasional</h3>
-                    <p class="text-gray-600 text-sm mb-4">Prestasi membanggakan kembali diukir oleh siswa kami dalam ajang bergengsi tingkat nasional...</p>
-                    <a href="berita.php" class="font-semibold text-blue-600 hover:text-blue-800">Baca Selengkapnya &rarr;</a>
+        <!-- ===== Sambutan Kepala Sekolah ===== -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/3 text-center">
+                        <img src="https://via.placeholder.com/250" alt="Foto Kepala Sekolah" class="rounded-full shadow-lg mx-auto w-48 h-48 md:w-64 md:h-64 object-cover">
+                        <h3 class="mt-4 text-xl font-bold">Bpk. indra robriandri M.Pd.</h3>
+                        <p class="text-gray-500">Kepala Sekolah</p>
+                    </div>
+                    <div class="md:w-2/3">
+                        <h2 class="text-3xl font-bold text-gray-800 mb-4">Sambutan Hangat</h2>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            Assalamu'alaikum Wr. Wb.
+                            <br>
+                            Puji syukur kehadirat Tuhan Yang Maha Esa, yang telah memberikan kita kesempatan untuk terus berkarya di dunia pendidikan. Saya sangat bangga menyambut Anda di rumah digital kami. Website ini merupakan cerminan dari semangat, dedikasi, dan inovasi yang kami tanamkan di Nama Sekolah.
+                        </p>
+                        <p class="text-gray-600 leading-relaxed">
+                            Kami berkomitmen untuk menyediakan lingkungan belajar yang aman, mendukung, dan menantang bagi setiap siswa. Mari bersama-sama kita wujudkan visi pendidikan yang lebih baik.
+                        </p>
+                    </div>
                 </div>
             </div>
+        </section>
 
-            <!-- Kartu 2: Pendaftaran -->
-            <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
-                <img src="https://via.placeholder.com/400x250/2/DDD" alt="Ilustrasi Pendaftaran" class="w-full h-48 object-cover">
-                <div class="p-6">
-                    <span class="text-sm text-green-500 bg-green-100 py-1 px-3 rounded-full">Pendaftaran</span>
-                    <h3 class="text-xl font-bold my-3">Pendaftaran Siswa Baru Tahun Ajaran 2027/2028 Dibuka</h3>
-                    <p class="text-gray-600 text-sm mb-4">Jadilah bagian dari keluarga besar kami! Pendaftaran siswa baru telah resmi dibuka...</p>
-                    <a href="pendaftaran.php" class="font-semibold text-green-600 hover:text-green-800">Lihat Alur Pendaftaran &rarr;</a>
+        <!-- ===== Fitur Unggulan/Berita ===== -->
+        <section class="py-16">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-10">Informasi Terkini</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Kartu 1: Berita -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="https://via.placeholder.com/400x250/1/DDD" alt="Ilustrasi Berita" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-sm text-blue-500 bg-blue-100 py-1 px-3 rounded-full">Berita</span>
+                            <h3 class="text-xl font-bold my-3">Siswa Nama Sekolah Raih Juara 1 Lomba Sains Nasional</h3>
+                            <p class="text-gray-600 text-sm mb-4">Prestasi membanggakan kembali diukir oleh siswa kami dalam ajang bergengsi tingkat nasional...</p>
+                            <a href="berita.php" class="font-semibold text-blue-600 hover:text-blue-800">Baca Selengkapnya &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Kartu 2: Pendaftaran -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="https://via.placeholder.com/400x250/2/DDD" alt="Ilustrasi Pendaftaran" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-sm text-green-500 bg-green-100 py-1 px-3 rounded-full">Pendaftaran</span>
+                            <h3 class="text-xl font-bold my-3">Pendaftaran Siswa Baru Tahun Ajaran 2027/2028 Dibuka</h3>
+                            <p class="text-gray-600 text-sm mb-4">Jadilah bagian dari keluarga besar kami! Pendaftaran siswa baru telah resmi dibuka...</p>
+                            <a href="pendaftaran.php" class="font-semibold text-green-600 hover:text-green-800">Lihat Alur Pendaftaran &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Kartu 3: Acara -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="https://via.placeholder.com/400x250/3/DDD" alt="Ilustrasi Acara" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-sm text-purple-500 bg-purple-100 py-1 px-3 rounded-full">Acara</span>
+                            <h3 class="text-xl font-bold my-3">Gelar Pentas Seni Tahunan: Ekspresi Tanpa Batas</h3>
+                            <p class="text-gray-600 text-sm mb-4">Saksikan kreativitas tanpa batas dari siswa-siswi kami dalam acara pentas seni tahunan...</p>
+                            <a href="berita.php" class="font-semibold text-purple-600 hover:text-purple-800">Lihat Detail Acara &rarr;</a>
+                        </div>
+                    </div>
                 </div>
             </div>
-
-            <!-- Kartu 3: Acara -->
-            <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
-                <img src="https://via.placeholder.com/400x250/3/DDD" alt="Ilustrasi Acara" class="w-full h-48 object-cover">
-                <div class="p-6">
-                    <span class="text-sm text-purple-500 bg-purple-100 py-1 px-3 rounded-full">Acara</span>
-                    <h3 class="text-xl font-bold my-3">Gelar Pentas Seni Tahunan: Ekspresi Tanpa Batas</h3>
-                    <p class="text-gray-600 text-sm mb-4">Saksikan kreativitas tanpa batas dari siswa-siswi kami dalam acara pentas seni tahunan...</p>
-                    <a href="berita.php" class="font-semibold text-purple-600 hover:text-purple-800">Lihat Detail Acara &rarr;</a>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
+        </section>
 
     </main>
     <!-- Akhir Konten Utama -->
@@ -217,6 +219,6 @@
 
     <!-- Custom JS -->
     <script src="public/js/script.js"></script>
-    </body>
+</body>
 
-    </html>
+</html>

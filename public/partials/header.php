@@ -28,7 +28,7 @@
             <div class="flex items-center justify-between">
                 <!-- Logo -->
                 <a href="index.php" class="text-2xl font-bold text-blue-600 hover:text-blue-800 transition-colors">
-                SMP PGRI 3 KOTA BOGOR   
+                    SMP PGRI 3 KOTA BOGOR
                 </a>
 
                 <!-- Navigasi Desktop -->
@@ -36,6 +36,7 @@
                     <a href="../index.php" class="text-gray-600 hover:text-blue-600 transition-colors">Beranda</a>
                     <a href="tentang-kami.php" class="text-gray-600 hover:text-blue-600 transition-colors">Tentang Kami</a>
                     <a href="akademik.php" class="text-gray-600 hover:text-blue-600 transition-colors">Akademik</a>
+                    <a href="struktur.php" class="text-gray-600 hover:text-blue-600 transition-colors">Struktur</a>
                     <a href="pendaftaran.php" class="text-gray-600 hover:text-blue-600 transition-colors">Pendaftaran</a>
                     <a href="berita.php" class="text-gray-600 hover:text-blue-600 transition-colors">Berita</a>
                     <a href="galeri.php" class="text-gray-600 hover:text-blue-600 transition-colors">Galeri</a>
@@ -58,6 +59,7 @@
             <a href="index.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Beranda</a>
             <a href="tentang-kami.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Tentang Kami</a>
             <a href="akademik.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Akademik</a>
+            <a href="struktur.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Struktur</a>
             <a href="pendaftaran.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Pendaftaran</a>
             <a href="berita.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Berita</a>
             <a href="galeri.php" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Galeri</a>
