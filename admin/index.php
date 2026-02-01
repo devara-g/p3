@@ -39,12 +39,12 @@
     <?php include 'partials/header.php'; ?>
 
     <!-- Main Content Area -->
-    <main class="ml-72 pt-28 px-12 pb-12 min-h-screen">
+    <main class="lg:ml-72 pt-24 lg:pt-28 px-4 sm:px-8 lg:px-12 pb-12 min-h-screen transition-all">
 
         <!-- Welcome Section -->
         <div class="mb-10" data-aos="fade-down">
             <h1 class="text-3xl font-extrabold text-slate-800 tracking-tight">Dashboard Overview</h1>
-            <p class="text-slate-500 mt-1">Pantau performa dan konten website sekolah Anda dalam satu tempat.</p>
+            <p class="text-slate-500 mt-1">Pantau performa dan konten website SMP PGRI 3 dalam satu tempat.</p>
         </div>
 
         <!-- Stats Cards Container -->
@@ -109,23 +109,23 @@
             <!-- Left Column: Recent News -->
             <div class="lg:col-span-2 space-y-8">
                 <div class="bg-white rounded-[2.5rem] shadow-sm border border-slate-100 overflow-hidden" data-aos="fade-right">
-                    <div class="p-8 border-b border-slate-50 flex items-center justify-between">
+                    <div class="p-6 md:p-8 border-b border-slate-50 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                         <div>
-                            <h2 class="text-xl font-bold text-slate-800">Berita Terbaru</h2>
-                            <p class="text-xs text-slate-400 font-medium">Postingan baru dalam 7 hari terakhir</p>
+                            <h2 class="text-lg md:text-xl font-bold text-slate-800">Berita Terbaru</h2>
+                            <p class="text-[10px] md:text-xs text-slate-400 font-medium">Postingan baru dalam 7 hari terakhir</p>
                         </div>
-                        <a href="berita.php" class="text-blue-600 text-sm font-bold hover:underline bg-blue-50 px-4 py-2 rounded-xl">Lihat Semua</a>
+                        <a href="berita.php" class="text-blue-600 text-xs md:text-sm font-bold hover:underline bg-blue-50 px-4 py-2 rounded-xl">Lihat Semua</a>
                     </div>
                     <div class="divide-y divide-slate-50">
                         <!-- News Item 1 -->
-                        <div class="p-8 hover:bg-slate-50 transition-colors flex items-center gap-6">
-                            <img src="https://via.placeholder.com/120x80" alt="News Image" class="w-24 h-20 rounded-2xl object-cover shadow-md">
+                        <div class="p-6 md:p-8 hover:bg-slate-50 transition-colors flex flex-col sm:flex-row items-start sm:items-center gap-4 md:gap-6">
+                            <img alt="News Image" class="w-full sm:w-24 h-40 sm:h-20 rounded-2xl object-cover shadow-md bg-slate-100">
                             <div class="flex-1">
                                 <span class="text-[10px] font-bold text-blue-600 uppercase tracking-widest bg-blue-50 px-3 py-1 rounded-full mb-2 inline-block">Akademik</span>
-                                <h4 class="font-bold text-slate-800 text-lg">Penerimaan Siswa Baru Tahun Ajaran 2026/2027 Resmi Dibuka</h4>
-                                <p class="text-slate-400 text-sm mt-1">Diposting: 28 Jan 2026 • 248 Views</p>
+                                <h4 class="font-bold text-slate-800 text-base md:text-lg leading-tight">Penerimaan Siswa Baru Tahun Ajaran 2026/2027 Resmi Dibuka</h4>
+                                <p class="text-slate-400 text-[10px] md:text-sm mt-1">Diposting: 28 Jan 2026 • 248 Views</p>
                             </div>
-                            <div class="flex gap-2">
+                            <div class="flex gap-2 w-full sm:w-auto justify-end">
                                 <button class="p-3 bg-slate-100 text-slate-600 rounded-xl hover:bg-blue-600 hover:text-white transition-all shadow-sm">
                                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
@@ -135,14 +135,14 @@
                         </div>
 
                         <!-- News Item 2 -->
-                        <div class="p-8 hover:bg-slate-50 transition-colors flex items-center gap-6">
-                            <img src="https://via.placeholder.com/120x80" alt="News Image" class="w-24 h-20 rounded-2xl object-cover shadow-md">
+                        <div class="p-6 md:p-8 hover:bg-slate-50 transition-colors flex flex-col sm:flex-row items-start sm:items-center gap-4 md:gap-6">
+                            <img alt="News Image" class="w-full sm:w-24 h-40 sm:h-20 rounded-2xl object-cover shadow-md bg-slate-100">
                             <div class="flex-1">
                                 <span class="text-[10px] font-bold text-purple-600 uppercase tracking-widest bg-purple-50 px-3 py-1 rounded-full mb-2 inline-block">Kegiatan</span>
-                                <h4 class="font-bold text-slate-800 text-lg">Lomba Inovasi Sains Tingkat SMP se-Kota Bogor</h4>
-                                <p class="text-slate-400 text-sm mt-1">Diposting: 25 Jan 2026 • 182 Views</p>
+                                <h4 class="font-bold text-slate-800 text-base md:text-lg leading-tight">Lomba Inovasi Sains Tingkat SMP se-Kota Bogor</h4>
+                                <p class="text-slate-400 text-[10px] md:text-sm mt-1">Diposting: 25 Jan 2026 • 182 Views</p>
                             </div>
-                            <div class="flex gap-2">
+                            <div class="flex gap-2 w-full sm:w-auto justify-end">
                                 <button class="p-3 bg-slate-100 text-slate-600 rounded-xl hover:bg-blue-600 hover:text-white transition-all shadow-sm">
                                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
@@ -165,7 +165,7 @@
                         <div class="space-y-6">
                             <!-- Message 1 -->
                             <div class="flex gap-4">
-                                <img src="https://ui-avatars.com/api/?name=Budi&background=random" class="w-10 h-10 rounded-full border border-white/20">
+                                <img alt="Profile Placeholder" class="w-10 h-10 rounded-full border border-white/20 bg-slate-800">
                                 <div>
                                     <h5 class="font-bold text-sm text-white">Budi Santoso</h5>
                                     <p class="text-xs text-white/50 mb-2 truncate max-w-[150px]">Bagaimana cara daftar online...</p>
@@ -174,7 +174,7 @@
                             </div>
                             <!-- Message 2 -->
                             <div class="flex gap-4">
-                                <img src="https://ui-avatars.com/api/?name=Ani&background=random" class="w-10 h-10 rounded-full border border-white/20">
+                                <img alt="Profile Placeholder" class="w-10 h-10 rounded-full border border-white/20 bg-slate-800">
                                 <div>
                                     <h5 class="font-bold text-sm text-white">Ani Wijaya</h5>
                                     <p class="text-xs text-white/50 mb-2 truncate max-w-[150px]">Kapan jadwal masuk semester...</p>

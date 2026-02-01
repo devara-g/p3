@@ -12,118 +12,115 @@
 
         body {
             font-family: 'Plus Jakarta Sans', sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            height: 100vh;
-            overflow: hidden;
+            background-color: #f8fafc;
+            margin: 0;
         }
 
-        .glass {
-            background: rgba(255, 255, 255, 0.2);
-            backdrop-filter: blur(15px);
-            -webkit-backdrop-filter: blur(15px);
-            border: 1px solid rgba(255, 255, 255, 0.3);
-            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+        .login-card {
+            background: white;
+            box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.05);
+            border-radius: 1.5rem;
+            width: 100%;
+            max-width: 420px;
+            border: 1px solid #f1f5f9;
+            transition: all 0.3s ease;
         }
 
-        .input-glass {
-            background: rgba(255, 255, 255, 0.1);
-            border: 1px solid rgba(255, 255, 255, 0.2);
+        .brand-gradient {
+            background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+        }
+
+        .input-solid {
+            background-color: #f8fafc;
+            border: 2px solid #e2e8f0;
+            transition: all 0.2s ease;
+        }
+
+        .input-solid:focus {
+            background-color: #fff;
+            border-color: #3b82f6;
+            outline: none;
+            box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+        }
+
+        .btn-elegant {
+            background-color: #1e293b;
             color: white;
             transition: all 0.3s ease;
         }
 
-        .input-glass:focus {
-            background: rgba(255, 255, 255, 0.2);
-            border-color: rgba(255, 255, 255, 0.5);
-            outline: none;
-            box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+        .btn-elegant:hover {
+            background-color: #0f172a;
+            transform: translateY(-1px);
+            box-shadow: 0 10px 20px -5px rgba(15, 23, 42, 0.3);
         }
 
-        .btn-premium {
-            background: linear-gradient(90deg, #00d2ff 0%, #3a7bd5 100%);
-            transition: all 0.3s ease;
-        }
-
-        .btn-premium:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(0, 210, 255, 0.4);
-        }
-
-        .blob {
-            position: absolute;
-            width: 500px;
-            height: 500px;
-            background: rgba(255, 255, 255, 0.1);
-            border-radius: 50%;
-            filter: blur(80px);
-            z-index: -1;
-            animation: move 20s infinite alternate;
-        }
-
-        @keyframes move {
-            from {
-                transform: translate(-10%, -10%);
-            }
-
-            to {
-                transform: translate(10%, 10%);
+        /* Responsive adjustments */
+        @media (max-width: 640px) {
+            .login-card {
+                margin: 1.5rem;
+                padding: 2rem;
             }
         }
     </style>
 </head>
 
-<body class="flex items-center justify-center relative">
+<body class="bg-[#F8FAFC] flex flex-col items-center justify-center min-h-screen p-6 sm:p-8">
 
-    <!-- Animated Background Blobs -->
-    <div class="blob top-0 left-0"></div>
-    <div class="blob bottom-0 right-0" style="animation-delay: -10s;"></div>
-
-    <div class="container mx-auto px-4 flex justify-center items-center h-full">
-        <div class="glass w-full max-w-md p-10 rounded-3xl" data-aos="zoom-in" data-aos-duration="1000">
-            <!-- Logo Section -->
-            <div class="text-center mb-10">
-                <div class="inline-flex items-center justify-center w-20 h-20 bg-white/20 rounded-2xl mb-4 backdrop-blur-md border border-white/30">
-                    <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
-                    </svg>
-                </div>
-                <h1 class="text-3xl font-bold text-white tracking-tight">Admin Portal</h1>
-                <p class="text-white/70 mt-2">SMP PGRI 3 KOTA BOGOR</p>
+    <div class="w-full flex flex-col items-center" data-aos="fade-up" data-aos-duration="800">
+        <!-- Logo Header -->
+        <div class="text-center mb-8">
+            <div class="inline-flex items-center justify-center w-16 h-16 bg-blue-600 rounded-[1.2rem] mb-4 shadow-xl shadow-blue-500/20">
+                <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                </svg>
             </div>
+            <h1 class="text-2xl font-bold text-slate-900 tracking-tight">Login Administrator</h1>
+            <p class="text-slate-500 text-sm mt-1">Sistem Informasi SMP PGRI 3 Kota Bogor</p>
+        </div>
 
-            <!-- Login Form -->
+        <!-- Stable Login Card -->
+        <div class="login-card p-8 sm:p-10">
             <form action="index.php" method="GET" class="space-y-6">
                 <div>
-                    <label class="block text-white/90 text-sm font-medium mb-2 ml-1">Username / Email</label>
-                    <input type="text" placeholder="Masukkan username" class="input-glass w-full px-5 py-4 rounded-2xl text-white placeholder-white/40 focus:ring-2 focus:ring-white/20">
+                    <label class="block text-slate-800 text-[11px] font-bold uppercase tracking-widest mb-2.5 ml-1">Username / Email</label>
+                    <input type="text" placeholder="Masukkan ID Anda" class="input-solid w-full px-5 py-4 rounded-xl text-slate-900 placeholder-slate-300 text-sm font-medium">
                 </div>
+
                 <div>
-                    <label class="block text-white/90 text-sm font-medium mb-2 ml-1">Password</label>
-                    <input type="password" placeholder="Masukkan password" class="input-glass w-full px-5 py-4 rounded-2xl text-white placeholder-white/40 focus:ring-2 focus:ring-white/20">
+                    <label class="block text-slate-800 text-[11px] font-bold uppercase tracking-widest mb-2.5 ml-1">Kata Sandi</label>
+                    <div class="relative">
+                        <input type="password" placeholder="••••••••" class="input-solid w-full px-5 py-4 rounded-xl text-slate-900 placeholder-slate-300 text-sm font-medium italic">
+                    </div>
                 </div>
 
-                <div class="flex items-center justify-between text-sm text-white/80 px-1">
-                    <label class="flex items-center">
-                        <input type="checkbox" class="rounded bg-white/10 border-white/20 mr-2">
-                        Ingat saya
+                <div class="flex items-center justify-between text-[11px] font-bold px-1">
+                    <label class="flex items-center text-slate-400 hover:text-slate-800 cursor-pointer transition-colors">
+                        <input type="checkbox" class="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500 mr-2">
+                        INGAT SAYA
                     </label>
-                    <a href="#" class="hover:text-white transition-colors">Lupa password?</a>
+                    <a href="#" class="text-blue-600 hover:text-blue-700 transition-colors">LUPA PASSWORD?</a>
                 </div>
 
-                <button type="submit" class="btn-premium w-full py-4 rounded-2xl text-white font-bold text-lg shadow-lg hover:opacity-90 transition-all">
-                    Masuk Sekarang
+                <button type="submit" class="w-full bg-slate-900 hover:bg-black text-white py-4 rounded-xl font-bold text-sm shadow-xl shadow-slate-200 active:scale-[0.98] transition-all">
+                    LOG IN KE PANEL
                 </button>
             </form>
 
-            <div class="mt-10 text-center">
-                <a href="../index.php" class="text-white/60 hover:text-white transition-colors text-sm flex items-center justify-center gap-2">
+            <div class="mt-8 pt-8 border-t border-slate-100 text-center">
+                <a href="../index.php" class="text-slate-400 hover:text-slate-800 transition-colors text-xs font-bold flex items-center justify-center gap-2">
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
                     </svg>
-                    Kembali ke Website
+                    Kembali ke Beranda Utama
                 </a>
             </div>
         </div>
+
+        <!-- Footer Info -->
+        <p class="text-center text-slate-400 text-[10px] font-bold mt-8 uppercase tracking-widest">
+            &copy; 2026 SMP PGRI 3 KOTA BOGOR. All Rights Reserved.
+        </p>
     </div>
 
     <!-- AOS Animation JS -->

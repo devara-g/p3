@@ -21,19 +21,19 @@
     <?php include 'partials/sidebar.php'; ?>
     <?php include 'partials/header.php'; ?>
 
-    <main class="ml-72 pt-28 px-12 pb-12 min-h-screen">
+    <main class="lg:ml-72 pt-24 lg:pt-28 px-4 sm:px-8 lg:px-12 pb-12 min-h-screen transition-all">
 
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-10" data-aos="fade-down">
             <div>
-                <h1 class="text-3xl font-extrabold text-slate-800 tracking-tight">Pesan Masuk</h1>
-                <p class="text-slate-500 mt-1">Daftar pertanyaan dan pesan dari pengunjung website.</p>
+                <h1 class="text-2xl md:text-3xl font-extrabold text-slate-800 tracking-tight">Pesan Masuk</h1>
+                <p class="text-xs md:text-base text-slate-500 mt-1">Daftar pertanyaan dan pesan dari pengunjung website.</p>
             </div>
             <div class="flex gap-3">
-                <button class="bg-white text-slate-600 font-bold py-4 px-6 rounded-2xl border border-slate-100 shadow-sm hover:bg-slate-50 transition-all flex items-center gap-2">
+                <button class="w-full md:w-auto bg-white text-slate-600 font-bold py-3 md:py-4 px-6 rounded-2xl border border-slate-100 shadow-sm hover:bg-slate-50 transition-all flex items-center justify-center gap-2">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
                     </svg>
-                    Hapus Semua
+                    <span class="text-sm md:text-base">Hapus Semua</span>
                 </button>
             </div>
         </div>
@@ -42,16 +42,18 @@
             <div class="divide-y divide-slate-50">
                 <?php
                 $messages = [
-                    ['name' => 'Budi Santoso', 'email' => 'budi@gmail.com', 'subject' => 'Tanya Pendaftaran', 'date' => '2 Jam yang lalu', 'new' => true, 'text' => 'Halo admin, saya ingin bertanya mengenai alur pendaftaran siswa baru untuk tahun ajaran depan...'],
-                    ['name' => 'Ani Wijaya', 'email' => 'ani.w@yahoo.com', 'subject' => 'Jadwal Semester', 'date' => '5 Jam yang lalu', 'new' => true, 'text' => 'Selamat siang, kapan jadwal pembagian raport semester ganjil ini ya? Terima kasih.'],
-                    ['name' => 'Indra Pratama', 'email' => 'indra99@gmail.com', 'subject' => 'Kerjasama Event', 'date' => 'Kemarin', 'new' => false, 'text' => 'Kami dari lembaga X tertarik untuk mengadakan seminar motivasi di SMP PGRI 3 Bogor...'],
-                    ['name' => 'Siti Aminah', 'email' => 'siti.aminah@outlook.id', 'subject' => 'Legalisir Ijazah', 'date' => '2 Hari yang lalu', 'new' => false, 'text' => 'Apakah bisa legalisir ijazah tahun 2015 di hari Sabtu?'],
+                    ['name' => 'bigskuy momski', 'email' => 'jannah@gmail.com', 'subject' => 'Tanya Pendaftaran', 'date' => '2 Jam yang lalu', 'new' => true, 'text' => 'Halo admin, saya ingin bertanya mengenai alur pendaftaran siswa baru untuk tahun ajaran depan...'],
+                    ['name' => 'bjorbun', 'email' => 'bundajannah@yahoo.com', 'subject' => 'Jadwal Semester', 'date' => '5 Jam yang lalu', 'new' => true, 'text' => 'Selamat siang, kapan jadwal pembagian raport semester ganjil ini ya? Terima kasih.'],
+                    ['name' => 'resmob', 'email' => 'penjaruy55@gmail.com', 'subject' => 'Kerjasama Event', 'date' => 'Kemarin', 'new' => false, 'text' => 'Kami dari lembaga X tertarik untuk mengadakan seminar motivasi di SMP PGRI 3 Bogor...'],
+                    ['name' => 'nasihuy1', 'email' => 'nasihuykorupsuy@outlook.id', 'subject' => 'Legalisir Ijazah', 'date' => '2 Hari yang lalu', 'new' => false, 'text' => 'Apakah bisa legalisir ijazah tahun 2015 di hari Sabtu?'],
                 ];
 
                 foreach ($messages as $msg): ?>
                     <div class="p-8 hover:bg-slate-50 transition-all cursor-pointer group flex items-start gap-6">
                         <div class="relative">
-                            <img src="https://ui-avatars.com/api/?name=<?= urlencode($msg['name']) ?>&background=random" class="w-14 h-14 rounded-2xl shadow-md">
+                            <div class="w-14 h-14 rounded-2xl shadow-md bg-slate-100 flex items-center justify-center text-slate-400 text-xs font-bold px-2 text-center overflow-hidden">
+                                <span alt="Avatar <?= $msg['name'] ?>"><?= $msg['name'] ?></span>
+                            </div>
                             <?php if ($msg['new']): ?>
                                 <span class="absolute -top-1 -right-1 w-4 h-4 bg-blue-600 border-2 border-white rounded-full"></span>
                             <?php endif; ?>

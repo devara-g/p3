@@ -21,19 +21,19 @@
     <?php include 'partials/sidebar.php'; ?>
     <?php include 'partials/header.php'; ?>
 
-    <main class="ml-72 pt-28 px-12 pb-12 min-h-screen">
+    <main class="lg:ml-72 pt-24 lg:pt-28 px-4 sm:px-8 lg:px-12 pb-12 min-h-screen transition-all">
 
         <!-- Header Section -->
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-10" data-aos="fade-down">
             <div>
-                <h1 class="text-3xl font-extrabold text-slate-800 tracking-tight">Galeri Foto</h1>
-                <p class="text-slate-500 mt-1">Kelola dokumentasi kegiatan dan fasilitas sekolah.</p>
+                <h1 class="text-2xl md:text-3xl font-extrabold text-slate-800 tracking-tight">Galeri Foto</h1>
+                <p class="text-xs md:text-base text-slate-500 mt-1">Kelola dokumentasi kegiatan dan fasilitas sekolah.</p>
             </div>
-            <button class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-8 rounded-2xl shadow-lg shadow-blue-500/30 transition-all flex items-center gap-3 active:scale-95">
+            <button class="w-full md:w-auto bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 md:py-4 px-6 md:px-8 rounded-2xl shadow-lg shadow-blue-500/30 transition-all flex items-center justify-center gap-3 active:scale-95">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
                 </svg>
-                Upload Foto Baru
+                <span class="text-sm md:text-base">Upload Foto Baru</span>
             </button>
         </div>
 
@@ -54,14 +54,14 @@
             foreach ($examples as $i => $ex): ?>
                 <div data-aos="fade-up" data-aos-delay="<?= ($i + 1) * 50 ?>" class="group bg-white rounded-[2.5rem] overflow-hidden shadow-sm border border-slate-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500">
                     <div class="relative h-56 overflow-hidden">
-                        <img src="https://via.placeholder.com/400x300?text=Foto+<?= ($i + 1) ?>" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        <img alt="Foto Galeri <?= ($i + 1) ?>" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 bg-slate-100">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
                             <div class="flex gap-2">
                                 <button class="w-10 h-10 bg-white/20 backdrop-blur-md text-white rounded-xl flex items-center justify-center hover:bg-white/40 transition-all"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
                                     </svg></button>
                                 <button class="w-10 h-10 bg-red-500/80 backdrop-blur-md text-white rounded-xl flex items-center justify-center hover:bg-red-600 transition-all"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 2 0 00-1 1v3M4 7h16" />
                                     </svg></button>
                             </div>
                         </div>

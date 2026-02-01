@@ -21,7 +21,7 @@
     <?php include 'partials/sidebar.php'; ?>
     <?php include 'partials/header.php'; ?>
 
-    <main class="ml-72 pt-28 px-12 pb-12 min-h-screen">
+    <main class="lg:ml-72 pt-24 lg:pt-28 px-4 sm:px-8 lg:px-12 pb-12 min-h-screen transition-all">
 
         <!-- Header Section -->
         <div class="mb-10" data-aos="fade-down">

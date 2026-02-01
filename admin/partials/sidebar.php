@@ -1,9 +1,9 @@
 <?php
 $current_page = basename($_SERVER['PHP_SELF']);
 ?>
-<aside id="sidebar" class="fixed left-0 top-0 h-screen w-72 bg-slate-900 text-slate-300 transition-all duration-300 z-50">
+<aside id="sidebar" class="fixed left-0 top-0 h-screen w-72 bg-slate-900 text-slate-300 transition-all duration-300 z-50 transform -translate-x-full lg:translate-x-0">
     <!-- Sidebar Header -->
-    <div class="h-20 flex items-center px-8 bg-slate-950/50 border-b border-slate-800">
+    <div class="h-20 flex items-center px-8 bg-slate-950/50 border-b border-slate-800 relative">
         <div class="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center mr-3 shadow-lg shadow-blue-500/20">
             <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
@@ -13,7 +13,15 @@ $current_page = basename($_SERVER['PHP_SELF']);
             <span class="text-white font-bold text-lg block leading-tight">AdminPanel</span>
             <span class="text-slate-500 text-xs font-medium">SMP PGRI 3 BGR</span>
         </div>
+
+        <!-- Close button mobile -->
+        <button id="close-sidebar" class="lg:hidden absolute right-4 text-slate-400 hover:text-white transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
     </div>
+
 
     <!-- Navigation Menu -->
     <nav class="p-6 space-y-2">
@@ -68,6 +76,28 @@ $current_page = basename($_SERVER['PHP_SELF']);
         </div>
     </nav>
 </aside>
+
+<!-- Sidebar Backdrop (Mobile only) -->
+<div id="sidebar-backdrop" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-40 hidden lg:hidden"></div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const sidebar = document.getElementById('sidebar');
+        const backdrop = document.getElementById('sidebar-backdrop');
+        const hamburger = document.getElementById('hamburger-menu');
+        const closeBtn = document.getElementById('close-sidebar');
+
+        function toggleSidebar() {
+            sidebar.classList.toggle('-translate-x-full');
+            backdrop.classList.toggle('hidden');
+            document.body.classList.toggle('overflow-hidden');
+        }
+
+        if (hamburger) hamburger.addEventListener('click', toggleSidebar);
+        if (closeBtn) closeBtn.addEventListener('click', toggleSidebar);
+        if (backdrop) backdrop.addEventListener('click', toggleSidebar);
+    });
+</script>
 
 <style>
     .active-link {

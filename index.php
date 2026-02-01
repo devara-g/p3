@@ -40,7 +40,7 @@
                     <a href="public/pendaftaran.php" class="text-gray-600 hover:text-blue-600 transition-colors">Pendaftaran</a>
                     <a href="public/berita.php" class="text-gray-600 hover:text-blue-600 transition-colors">Berita</a>
                     <a href="public/galeri.php" class="text-gray-600 hover:text-blue-600 transition-colors">Galeri</a>
-                    <a href="kontak.php" class="text-gray-600 hover:text-blue-600 transition-colors">Kontak</a>
+                    <a href="public/kontak.php" class="text-gray-600 hover:text-blue-600 transition-colors">Kontak</a>
                 </nav>
 
                 <!-- Tombol Menu Mobile -->

@@ -21,19 +21,19 @@
     <?php include 'partials/sidebar.php'; ?>
     <?php include 'partials/header.php'; ?>
 
-    <main class="ml-72 pt-28 px-12 pb-12 min-h-screen">
+    <main class="lg:ml-72 pt-24 lg:pt-28 px-4 sm:px-8 lg:px-12 pb-12 min-h-screen transition-all">
 
         <!-- Header Section -->
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-10" data-aos="fade-down">
             <div>
-                <h1 class="text-3xl font-extrabold text-slate-800 tracking-tight">Kelola Berita</h1>
-                <p class="text-slate-500 mt-1">Buat, edit, dan hapus berita atau informasi terbaru sekolah.</p>
+                <h1 class="text-2xl md:text-3xl font-extrabold text-slate-800 tracking-tight">Kelola Berita</h1>
+                <p class="text-xs md:text-base text-slate-500 mt-1">Buat, edit, dan hapus berita atau informasi terbaru sekolah.</p>
             </div>
-            <button class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-8 rounded-2xl shadow-lg shadow-blue-500/30 transition-all flex items-center gap-3 active:scale-95">
+            <button class="w-full md:w-auto bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 md:py-4 px-6 md:px-8 rounded-2xl shadow-lg shadow-blue-500/30 transition-all flex items-center justify-center gap-3 active:scale-95">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
                 </svg>
-                Tambah Berita Baru
+                <span class="text-sm md:text-base">Tambah Berita Baru</span>
             </button>
         </div>
 
@@ -84,7 +84,7 @@
                         <tr class="hover:bg-slate-50/50 transition-colors">
                             <td class="px-8 py-6">
                                 <div class="flex items-center gap-4">
-                                    <img src="https://via.placeholder.com/60x60" class="w-16 h-12 rounded-xl object-cover shadow-sm">
+                                    <img alt="Thumbnail" class="w-16 h-12 rounded-xl object-cover shadow-sm bg-slate-100">
                                     <div>
                                         <h4 class="font-bold text-slate-800 text-sm hover:text-blue-600 cursor-pointer transition-colors max-w-xs truncate">Penerimaan Siswa Baru Tahun Ajaran 2026/2027 Resmi Dibuka</h4>
                                         <p class="text-[10px] text-slate-400 mt-1 uppercase font-bold tracking-tighter">Oleh: Admin Sekolah</p>
